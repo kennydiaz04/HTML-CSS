@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midias en HTML5</title>
+</head>
+<body>
+    <h1>Imagem dinamica</h1>
+    <p>Tente abrir esse site em varios dispositivos</p>
+
+    <picture>
+        <source media="(max-width: 700px)" srcset="imagens/img-p.png" type="image/png">
+        <source media="(max-width: 1050px)" srcset="imagens/img-m.png" type="image/png">
+        <img src="imagens/img-g.png" alt="Imagem flexivel">
+    </picture>
+    <h1>Pode escutar os audios de qualquer pessoa</h1>
+    <audio controls autoplay loop>
+        <source src="midia/guanacast-33.mp3" type="audio/mpeg">
+        <source src="midia/happy-mistake.ogg" type="audio/ogg">
+        <!--mp3 e ogg-->
+    </audio>
+    <p>Sim nao fuciona infelizmente não sirve, <a href="midia/guanacast-33.mp3">Click aqui para baixar</a></p>
+    
+</body>
+</html>

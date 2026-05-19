@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usando DIV</title>
+    <style>
+        body {
+            font-family: cursive;
+            font-size: 20px;
+        }
+        div:hover {
+            color: blueviolet;
+            
+            
+        }
+        div:hover > p {
+            display: block;
+        }
+        div > p {
+            display: none;
+            
+        }
+        a{
+            text-decoration: none;
+            color: red;
+        }
+        a:visited {
+            color: darkred;
+        }
+        a:active{
+            color: blue;
+        }
+
+        div#div01 a:hover{
+            background-color: yellow;
+        }
+        
+
+        div#div02 > a:hover{
+            background-color: blue;
+
+        }
+        div#div03 > a:hover{
+            background-color: red;
+            color:black;
+
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Usando la tag Div</h1>
+    <p>Esta parte não importa</p>
+    <div>
+        pase el mouse por encima par que vea
+        <p>Este texto esta escondido</p>
+    </div>
+
+    <h1>Usando link com a tag Div</h1>
+    <div id="div01">
+        <a href="#" target="_blank">puede dar click</a>
+    </div>
+    <div id="div02">
+        <a href="https://www.youtube.com/watch?v=WPtRX4n0UJs&list=PLHz_AreHm4dlUpEXkY1AyVLQGcpSgVF8s&index=21" target="_blank">siga al siguiente<a>
+    </div>
+    <div id="div03">
+        <a href="]" target="_blank">Mas loco que los anteriores</a>
+    </div>
+    
+</body>
+</html>
