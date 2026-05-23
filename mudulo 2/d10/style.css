@@ -136,6 +136,23 @@ img {
    
 }
 
+div#video {
+    background-color: var(--cor-1);
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-bottom: 61%;
+    position: relative;    
+}
+
+div#video > iframe {
+    position: absolute;
+    top: 7%;
+    left: 7%;
+    width: 85%;
+    height: 85%;
+}
+
 aside.pie {
     background-color: #29f500af;
     margin: auto;
